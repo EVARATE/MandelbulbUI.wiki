@@ -1,7 +1,7 @@
 ## Mandelwhat?
 
 In case you don't know what a Mandelbulb fractal is [here](https://en.wikipedia.org/wiki/Mandelbulb) is the wikipedia article.
-The application can generate 3d points which are in the Mandelbulb set and process those points (see [Features](https://github.com/EVARATE/MandelbulbUI/wiki/User-guide#features).
+The application can generate 3d points which are in the Mandelbulb set and process those points (see [Features](https://github.com/EVARATE/MandelbulbUI/wiki/User-guide#features)).
 
 ## Why?
 
