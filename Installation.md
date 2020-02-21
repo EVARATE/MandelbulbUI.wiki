@@ -4,6 +4,6 @@ After downloading the Appimage move it to a convenient folder. Now you need to g
 
 `chmod +x MandelbulbUI-x86_64.AppImage`
 
-Now you can double click it in a file browser or via the terminal:
+Now you can open it with a double click it in a file browser or via the terminal:
 
 `./MandelbulbUI-x86_64.AppImage`
