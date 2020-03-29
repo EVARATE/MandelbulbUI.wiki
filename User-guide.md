@@ -15,7 +15,7 @@
 ## Features
 
 - **Filter Hull:** Removes all points of a cloud which are fully surrounded by other points. This preserves the shape of the cloud and essentially gets rid of the volume.
-- **Generate Mesh:** Generates a triangle mesh from a point cloud via the marching cubes algorithm. It is recommended to not use a 'hull cloud' but the raw mandelbulb cloud as input to prevent the creation of unnecessary triangles.
+- **Generate Mesh:** Generates a triangle mesh from a point cloud via the marching cubes algorithm. It is recommended to not use a 'hull cloud' but the raw mandelbulb cloud as input to prevent the creation of unnecessary triangles. So far the mesh is very inefficient. Each triangle saves the coordinates of all of its three vertices even if the same vertex is part of multiple triangles. If you want to use the mesh I recommend importing it into e.g. blender and remove all overlapping vertices and calculate normals.
 
 ## Import/Export
 
